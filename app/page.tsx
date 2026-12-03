@@ -19,6 +19,7 @@ import { HeroActionButtons } from '@/components/hero-action-buttons'
 import { FounderStorySection } from '@/components/founder-story-section'
 import { MinistryVideoSection } from '@/components/ministry-video-section'
 import { PastorPreachingSection } from '@/components/pastor-preaching-section'
+import { PartnersSection } from '@/components/partners-section'
 import { TextRevealDifferentDirections } from '@/components/text-reveal-different-directions'
 import { Button } from '@/components/ui/button'
 import { CtaBand } from '@/components/cta-band'
@@ -420,6 +421,8 @@ export default function HomePage() {
           </Reveal>
         </div>
       </section>
+
+      <PartnersSection />
 
       <CtaBand />
     </>
