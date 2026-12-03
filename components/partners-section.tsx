@@ -24,14 +24,6 @@ export function PartnersSection() {
               Working together to advance the Gospel
             </h2>
           </Reveal>
-          <Reveal delay={2}>
-            <p className="mt-5 text-lg leading-relaxed text-muted-foreground">
-              We partner with like-minded churches, humanitarian, and
-              faith-based organisations locally and internationally to advance
-              evangelism, discipleship, community development, and relief
-              efforts.
-            </p>
-          </Reveal>
         </div>
 
         <div className="mt-12 flex flex-wrap items-center justify-center gap-8">
